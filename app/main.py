@@ -30,3 +30,5 @@ async def ingest(file: UploadFile):
         "status": "success",
         "doc_id": doc_id
     }
+
+
